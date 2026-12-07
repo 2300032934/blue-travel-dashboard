@@ -1,0 +1,171 @@
+
+.container {
+  background: #ffffff;
+  margin-top: 28px;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  min-width: 0;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.heading h2 {
+  color: #13364c;
+  font-size: 19px;
+  margin: 0 0 7px;
+}
+
+.heading p {
+  color: #52697b;
+  font-size: 13px;
+  margin: 0;
+}
+
+.count {
+  color: #176b9b;
+  background: #eaf4fa;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.filters {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.filterGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.filterGroup label {
+  font-size: 12px;
+  color: #52697b;
+  font-weight: 600;
+}
+
+.filterGroup select {
+  padding: 10px 12px;
+  border: 1px solid #d5e0e8;
+  border-radius: 7px;
+  background: white;
+  color: #173349;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.filterGroup select:focus-visible {
+  outline: 2px solid #176b9b;
+  outline-offset: 2px;
+}
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.table th {
+  background: #f1f5f9;
+  color: #52697b;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 14px 12px;
+}
+
+.table td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #edf1f5;
+  color: #354e60;
+  font-size: 13px;
+}
+
+.table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.bookingId {
+  color: #176b9b !important;
+  font-weight: 600;
+}
+
+.amount {
+  font-weight: 600;
+  color: #13364c !important;
+}
+
+.status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.confirmed {
+  background: #e6f7ed;
+  color: #198754;
+}
+
+.pending {
+  background: #fff4df;
+  color: #a66b00;
+}
+
+.cancelled {
+  background: #fdeaea;
+  color: #c0392b;
+}
+
+.empty {
+  text-align: center;
+  padding: 45px 15px;
+  color: #52697b;
+}
+
+.empty h3 {
+  color: #13364c;
+  margin-bottom: 8px;
+}
+
+.empty p {
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 16px;
+  }
+
+  .heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .filters {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .filterGroup select {
+    max-width: 100%;
+  }
+}

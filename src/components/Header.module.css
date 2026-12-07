@@ -1,0 +1,45 @@
+
+.header {
+  height: 70px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.breadcrumb {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: #52697b;
+  font-size: 14px;
+}
+
+.breadcrumb strong {
+  color: #13364c;
+}
+
+.admin {
+  color: #13364c;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+
+@media (max-width: 560px) {
+  .header {
+    height: 58px;
+    padding: 0 14px;
+  }
+
+  .breadcrumb {
+    font-size: 12px;
+  }
+
+  .admin {
+    font-size: 12px;
+  }
+}
